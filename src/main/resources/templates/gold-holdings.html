@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Gold Holdings | Digital Gold Wallet</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" th:href="@{/css/header.css}">
+    <link rel="stylesheet" th:href="@{/css/footer.css}">
+    <link rel="stylesheet" th:href="@{/css/common.css}">
+    <link rel="stylesheet" th:href="@{/css/details.css}">
+</head>
+<body class="dgw-page" th:attr="data-user-id=${userId},data-backend-url=${backendBaseUrl}">
+<div th:replace="~{fragments/header :: header}"></div>
+<main class="page-main">
+    <div class="container-fluid page-container">
+        <a id="backLink" class="back-link" th:href="@{/modules/himanshu}">Back to Users</a>
+        <section class="page-heading">
+            <div><span class="page-eyebrow">Virtual Gold Management</span><h2>Virtual Gold Holdings</h2><p>View virtual gold holdings associated with the selected user.</p></div>
+        </section>
+        <div id="statusMessage" role="status" aria-live="polite" hidden></div>
+        <section class="profile-panel">
+            <div id="profileIcon" class="profile-icon"></div>
+            <div class="profile-details">
+                <span class="profile-label">Selected User</span>
+                <h3 id="userName">Loading...</h3>
+                <div class="profile-information">
+                    <div class="profile-field"><span>Email</span><p id="userEmail">—</p></div>
+                    <div class="profile-field"><span>Wallet Balance</span><p id="userBalance">—</p></div>
+                    <div class="profile-field"><span>Created Date</span><p id="userCreatedAt">—</p></div>
+                </div>
+                <div class="profile-address"><span id="addressIcon"></span><span id="userAddress">—</span></div>
+            </div>
+        </section>
+        <section class="summary-grid" aria-label="Virtual gold holdings summary">
+            <article class="summary-card"><div class="summary-card-top"><span>Total Holding Records</span><span id="totalIcon"></span></div><h3 id="totalHoldings">—</h3><p>Across all pages</p></article>
+            <article class="summary-card"><div class="summary-card-top"><span>Gold Quantity</span><span id="quantityIcon"></span></div><h3 id="pageQuantity" class="gold-value">—</h3><p>Current page only</p></article>
+        </section>
+        <section class="records-heading">
+            <div><h3>Virtual Gold Records</h3><p>Virtual gold holdings are read-only.</p></div>
+            <span class="record-count" id="recordCount" aria-live="polite">Loading...</span>
+        </section>
+        <section class="table-panel">
+            <div class="table-responsive">
+                <table class="dgw-table details-table holdings-table">
+                    <thead><tr><th scope="col">Created Date</th><th scope="col">Gold Quantity</th><th scope="col">Vendor Name</th><th scope="col">Vendor Branch Address</th></tr></thead>
+                    <tbody id="holdingsTableBody"><tr><td colspan="4" class="empty-state">Loading holdings...</td></tr></tbody>
+                </table>
+            </div>
+            <div th:replace="~{fragments/pagination :: pagination}"></div>
+        </section>
+    </div>
+</main>
+<div th:replace="~{fragments/footer :: footer}"></div>
+<script th:src="@{/js/icons.js}"></script>
+<script th:src="@{/js/common.js}"></script>
+<script th:src="@{/js/api.js}"></script>
+<script th:src="@{/js/pagination.js}"></script>
+<script th:src="@{/js/gold-holdings.js}"></script>
+</body>
+</html>
