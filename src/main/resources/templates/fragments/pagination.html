@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<div th:fragment="pagination" class="dgw-pagination">
+
+    <!-- Record Information -->
+    <span id="paginationInfo"
+          class="pagination-info"
+          aria-live="polite">
+        Showing 0 records
+    </span>
+
+    <!-- Records Per Page -->
+    <div class="pagination-size">
+
+        <label for="pageSize">Rows per page:</label>
+
+        <select id="pageSize">
+            <option value="5" selected>5</option>
+            <option value="10">10</option>
+            <option value="20">20</option>
+            <option value="50">50</option>
+        </select>
+
+    </div>
+
+    <!-- Navigation -->
+    <nav class="pagination-controls"
+         aria-label="Table pagination">
+
+        <button type="button"
+                id="firstPage"
+                aria-label="First page"
+                disabled>
+            &laquo;
+        </button>
+
+        <button type="button"
+                id="prevPage"
+                aria-label="Previous page"
+                disabled>
+            &lsaquo;
+        </button>
+
+        <span id="pageIndicator">
+            Page 0 of 0
+        </span>
+
+        <button type="button"
+                id="nextPage"
+                aria-label="Next page"
+                disabled>
+            &rsaquo;
+        </button>
+
+        <button type="button"
+                id="lastPage"
+                aria-label="Last page"
+                disabled>
+            &raquo;
+        </button>
+
+    </nav>
+
+</div>
+
+</body>
+</html>

@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     Icons.set($("backLink"), "arrowLeft", "Back to Users");
     [["profileIcon", "user", 36], ["addressIcon", "location", 18],
-        ["totalIcon", "receipt", 22], ["quantityIcon", "coins", 22]]
+     ["totalIcon", "receipt", 22], ["quantityIcon", "coins", 22]]
         .forEach(([id, icon, size]) => $(id).append(Icons.create(icon, size)));
 
     function addressText(parts) {

@@ -1,0 +1,275 @@
+
+/* =========================================
+   DIGITAL GOLD WALLET - MASTER PAGES
+   Requires common.css
+   ========================================= */
+
+/* ================= MASTER PAGE ================= */
+
+.master-page .page-heading {
+    margin-bottom: 30px;
+}
+
+.master-page .search-panel {
+    margin-bottom: 24px;
+}
+
+/* ================= TABLE LAYOUT ================= */
+
+.master-table {
+    min-width: 850px;
+}
+
+.vendor-table {
+    min-width: 1100px;
+}
+
+.user-table {
+    min-width: 850px;
+}
+
+.master-table th:last-child,
+.master-table td:last-child {
+    width: 1%;
+    white-space: nowrap;
+}
+
+.master-table td:last-child .action-buttons {
+    flex-wrap: nowrap;
+}
+
+/* ================= PRIMARY RECORD NAME ================= */
+
+.record-name {
+    color: var(--text-primary);
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.record-secondary {
+    display: block;
+
+    margin-top: 5px;
+
+    color: var(--text-secondary);
+
+    font-size: 12px;
+    font-weight: 400;
+}
+
+/* ================= CONTACT INFORMATION ================= */
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+.contact-email {
+    color: #dedee3;
+
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.contact-phone {
+    color: var(--text-secondary);
+
+    font-size: 12px;
+}
+
+/* ================= GOLD QUANTITY AND PRICE ================= */
+
+.quantity-cell {
+    color: var(--text-primary);
+
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+
+    white-space: nowrap;
+}
+
+.price-cell {
+    color: var(--gold-light) !important;
+
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+
+    white-space: nowrap;
+}
+
+/* ================= ADDRESS DISPLAY ================= */
+
+.address-cell {
+    min-width: 160px;
+    max-width: 260px;
+
+    line-height: 1.6;
+
+    overflow-wrap: anywhere;
+}
+
+/* ================= MASTER MODAL ================= */
+
+.master-modal .modal-dialog {
+    max-width: 760px;
+}
+
+.master-modal .modal-body {
+    padding: 25px;
+}
+
+/* ================= FORM GRID ================= */
+
+.form-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    column-gap: 20px;
+    row-gap: 0;
+}
+
+.form-grid > * {
+    min-width: 0;
+}
+
+.form-grid .full-width {
+    grid-column: 1 / -1;
+}
+
+/* ================= FORM SECTION ================= */
+
+.form-section {
+    margin-bottom: 22px;
+}
+
+.form-section:last-child {
+    margin-bottom: 0;
+}
+
+.form-section-heading {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.form-section-heading svg {
+    width: 18px;
+    height: 18px;
+
+    color: var(--gold);
+}
+
+.form-section-heading h6 {
+    margin: 0;
+
+    color: var(--gold-light);
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ================= ADDRESS SECTION ================= */
+
+.address-section {
+    margin-top: 12px;
+    padding: 20px;
+
+    background: rgba(212, 175, 55, 0.025);
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+}
+
+.address-section .form-section-heading {
+    margin-bottom: 18px;
+}
+
+.address-note {
+    margin: 0 0 18px;
+
+    color: var(--text-secondary);
+
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* ================= RECORD INFORMATION ================= */
+
+.record-information {
+    margin-bottom: 20px;
+    padding: 12px 16px;
+
+    background: rgba(212, 175, 55, 0.05);
+
+    color: var(--gold-muted);
+
+    border: 1px solid rgba(212, 175, 55, 0.15);
+    border-radius: var(--radius-sm);
+
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* ================= FORM ACTIONS ================= */
+
+.master-modal .modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.master-modal .modal-footer button {
+    min-width: 100px;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+@media (max-width: 768px) {
+
+    .master-page .page-heading {
+        margin-bottom: 22px;
+    }
+
+    .master-modal .modal-dialog {
+        max-width: calc(100% - 24px);
+        margin: 12px auto;
+    }
+
+    .master-modal .modal-body {
+        padding: 18px;
+    }
+
+    .master-table th,
+    .master-table td {
+        padding: 14px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        column-gap: 0;
+    }
+
+    .address-section {
+        padding: 15px;
+    }
+
+    .master-modal .modal-footer {
+        flex-wrap: wrap;
+    }
+}
