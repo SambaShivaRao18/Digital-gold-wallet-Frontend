@@ -1,0 +1,147 @@
+
+/* =========================================
+   DIGITAL GOLD WALLET - SHARED FOOTER
+   ========================================= */
+
+.dgw-footer {
+    position: relative;
+    margin-top: auto;
+    padding: 24px 20px 18px;
+
+    background: linear-gradient(
+        135deg,
+        #090b10,
+        #1c1b19,
+        #090b10
+    );
+
+    color: #f5f5f5;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Gold top border */
+
+.dgw-footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #d4af37,
+        transparent
+    );
+}
+
+/* Main container */
+
+.dgw-footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Centered brand */
+
+.dgw-footer-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+/* Gold logo */
+
+.dgw-footer-logo {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #d4af37;
+
+    background: rgba(212, 175, 55, 0.06);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 12px;
+}
+
+.dgw-footer-logo svg {
+    width: 36px;
+    height: 36px;
+}
+
+/* Brand title */
+
+.dgw-footer-brand-text h3 {
+    margin: 0;
+    color: #f5f5f5;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: -0.4px;
+}
+
+.dgw-footer-brand-text h3 span {
+    color: #d4af37;
+}
+
+/* Description */
+
+.dgw-footer-brand-text p {
+    margin: 5px 0 0;
+    color: #a1a1aa;
+    font-size: 12px;
+    letter-spacing: 0.3px;
+}
+
+/* Divider */
+
+.dgw-footer-divider {
+    height: 1px;
+    margin: 20px 0 14px;
+    background: rgba(212, 175, 55, 0.16);
+}
+
+/* Copyright */
+
+.dgw-footer-bottom {
+    text-align: center;
+}
+
+.dgw-footer-bottom p {
+    margin: 0;
+    color: #a1a1aa;
+    font-size: 11px;
+    letter-spacing: 0.4px;
+    line-height: 1.6;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 576px) {
+
+    .dgw-footer {
+        padding: 22px 15px 16px;
+    }
+
+    .dgw-footer-brand {
+        gap: 10px;
+    }
+
+    .dgw-footer-brand-text h3 {
+        font-size: 17px;
+    }
+
+    .dgw-footer-brand-text p {
+        font-size: 10px;
+    }
+
+    .dgw-footer-bottom p {
+        font-size: 10px;
+    }
+}
